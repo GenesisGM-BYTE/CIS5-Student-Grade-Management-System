@@ -100,3 +100,151 @@ A missing program, video, or repository earns a score of 0. A video with no audi
 ## Academic Integrity
 
 You may use artificial intelligence tools as a study aid. The program and the written explanation must be your own work. Work that you cannot explain will receive a zero.
+## CIS 5 FINAL PROJECT
+
+Student Grade Management System 
+
+Name: Genesis Martinez 
+Course: CIS 5
+Instructor: Professor Paul
+
+## Project Description:
+This program is a Student Grade Management System written in C++. The program allows the user to enter student names and scores, stores the information using structures and arrays, displays a formatted report, calculates the class average, finds the highest and lowest scores, and saves the results to a text file.
+
+The goal of this porject is to demostrate the programming concepts learned throughout CIS 5.
+
+## Course  Topics Used 
+
+* Variables 
+
+* If/Else Statements
+
+* Loops
+
+* Functions
+
+* Arrays 
+
+* Structures
+
+* References
+
+* Pointers
+
+* Input/Output
+
+* iomanip (setw)
+
+* File Processing (fstream)
+
+**STRUCTURE USED**
+
+struct Student 
+
+{
+   
+    string name;
+    int score;
+};
+
+The structre store:
+
+* Student name
+* Student score 
+
+**COMPILE INSTRUCTIONS**
+
+Shell
+
+ g++ -std=c++17 -Wall -Wextra -o final main.cpp
+
+
+ **RUN INSTUCTIONS**
+
+ Shell 
+
+  ./final
+
+**COMPILE and RUN**
+
+Shell 
+
+g++ -std=c++17 -Wall -Wextra -o final main.cpp && ./final
+
+
+**SAMPLE RUN**
+
+```
+Name: Genesis
+Score: 100
+Name: Leo
+Score: 95
+Name: Theo
+Score: 75
+Name: Alex
+Score: 63
+Name: Tails
+Score: 54
+
+
+Student Report
+----------------------------------
+Name                Score
+----------------------------------
+Genesis             100
+Leo                 95
+Theo                75
+Alex                63
+Tails               54
+----------------------------------
+
+Average Score: 77.4
+
+Highest Score:
+Genesis - 100
+
+Lowest Score:
+Sarah - 54
+Wrote report.txt
+```
+**Pointer Example**
+
+The project uses pointers to locate the highest-scoring and lowest-scoring students.
+
+Student* highestStudent;
+
+Student* lowestStudent;
+
+**Reference Example**
+
+The project uses a reference parameter to calculate the average score.
+
+** Files Included**
+
+README.md
+
+main.cpp
+
+report.txt
+
+**Video Demostration**
+
+My video demonstartes:
+
+* The source code 
+
+* The structure 
+
+* Arrays
+
+* Functions
+
+* References
+
+* Pointers
+
+* File ouput
+
+* Successful compilation
+
+* Successful execuation of the program
